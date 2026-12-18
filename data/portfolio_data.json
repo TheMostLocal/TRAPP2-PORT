@@ -1,274 +1,433 @@
 {
   "schema": "valuatio-portfolio/v1",
-  "generatedAt": "2026-06-22T23:34:08.043Z",
+  "generatedAt": "2026-12-18T20:53:56.966865Z",
+  "source": "supabase-export",
+  "lastChangeInSupabase": "2026-10-15T16:10:38.297+00:00",
   "counts": {
-    "portfolio": 4,
-    "holdings": 0,
+    "portfolio": 5,
+    "holdings": 1,
     "watching": 1,
-    "tracking": 2,
+    "tracking": 3,
     "avoid": 0,
-    "transactions": 4
+    "transactions": 5
   },
   "cashPosition": 94640,
   "portfolio": [
     {
       "id": "GLD-1781937135894-jo5t4",
-      "addedAt": "2026-06-20T06:32:15.894Z",
-      "ticker": "GLD",
-      "position": "Tracking",
+      "name": "SPDR Gold Shares",
       "notes": [
         {
           "ts": "2026-06-20T06:32:15.893Z",
           "text": "Added to Tracking from Valuation tab @ $387.12",
           "priceAtNote": 387.119995
         }
-      ]
+      ],
+      "sector": "ETF",
+      "thesis": "Added to Tracking from Valuation tab @ $387.12",
+      "ticker": "GLD",
+      "addedAt": "2026-06-20T06:32:15.894Z",
+      "openDate": "2026-06-20T06:32:15.894Z",
+      "position": "Tracking",
+      "livePrice": 375.99,
+      "open_date": "2026-06-20T06:32:15.894Z",
+      "assetClass": "etf",
+      "conviction": 35.3
+    },
+    {
+      "id": "TSM-1781937043950-06834",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "notes": [
+        {
+          "ts": "2026-06-20T06:30:43.949Z",
+          "text": "Added to Tracking from Valuation tab @ $462.12",
+          "priceAtNote": 462.119995
+        }
+      ],
+      "sector": "Technology",
+      "thesis": "Added to Tracking from Valuation tab @ $462.12",
+      "ticker": "TSM",
+      "addedAt": "2026-06-20T06:30:43.950Z",
+      "openDate": "2026-06-20T06:30:43.950Z",
+      "position": "Tracking",
+      "livePrice": 430,
+      "open_date": "2026-06-20T06:30:43.950Z",
+      "assetClass": "equity",
+      "conviction": 75.3
     },
     {
       "id": "NVDA-1781937467206-7lrqh",
-      "addedAt": "2026-06-20T06:37:47.206Z",
-      "ticker": "NVDA",
-      "position": "Tracking",
+      "name": "NVIDIA Corporation",
       "notes": [
         {
           "ts": "2026-06-20T06:37:47.203Z",
           "text": "Added to Tracking from Valuation tab @ $210.69",
           "priceAtNote": 210.690002
         }
-      ]
+      ],
+      "sector": "Technology",
+      "thesis": "Added to Tracking from Valuation tab @ $210.69",
+      "ticker": "NVDA",
+      "addedAt": "2026-06-20T06:37:47.206Z",
+      "openDate": "2026-06-20T06:37:47.206Z",
+      "position": "Tracking",
+      "livePrice": 221.3,
+      "open_date": "2026-06-20T06:37:47.206Z",
+      "assetClass": "equity",
+      "conviction": 75.1
     },
     {
       "id": "AAPL-1782101366221-bvz3g",
-      "addedAt": "2025-12-30T12:00:00.000Z",
-      "ticker": "AAPL",
-      "position": "Long",
+      "pnl": 6958,
       "qty": 100,
-      "costBasis": 273.08,
       "fees": 30,
+      "name": "Apple Inc.",
       "notes": [
         {
           "ts": "2025-12-30T12:00:00.000Z",
           "text": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
-          "priceAtNote": 273.08,
-          "backdated": true
+          "backdated": true,
+          "priceAtNote": 273.08
         }
       ],
-      "_source": "modal"
+      "pnlPct": 25.59,
+      "sector": "Technology",
+      "shares": 100,
+      "thesis": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+      "ticker": "AAPL",
+      "weight": 100,
+      "_source": "modal",
+      "addedAt": "2025-12-30T12:00:00.000Z",
+      "avgCost": 273.08,
+      "openDate": "2025-12-30T12:00:00.000Z",
+      "position": "Long",
+      "costBasis": 273.08,
+      "livePrice": 342.96,
+      "open_date": "2025-12-30T12:00:00.000Z",
+      "returnPct": 25.59,
+      "assetClass": "equity",
+      "conviction": 67.8,
+      "marketValue": 34296,
+      "priceSource": "market",
+      "markPriceUsd": 342.959991,
+      "priceCurrency": "USD"
     },
     {
+      "id": "TSM-legacy-6-2026-06-22",
       "qty": null,
       "fees": 0,
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "notes": [],
-      "pnlPct": 0,
+      "pnlPct": -6.95,
       "sector": "Technology",
       "ticker": "TSM",
       "_source": "modal",
       "addedAt": "2026-06-22T12:00:00.000Z",
+      "avgCost": 462.12,
+      "openDate": "2026-06-22T12:00:00.000Z",
       "position": "Watching",
       "costBasis": 462.12,
-      "livePrice": 462.12,
-      "returnPct": 0,
+      "livePrice": 430,
+      "open_date": "2026-06-22T12:00:00.000Z",
+      "returnPct": -6.95,
       "assetClass": "equity",
-      "conviction": 52,
-      "id": "TSM-legacy-6-2026-06-22"
+      "conviction": 75.3
     }
   ],
   "byRole": {
-    "holdings": [],
+    "holdings": [
+      {
+        "id": "AAPL-1782101366221-bvz3g",
+        "pnl": 6958,
+        "qty": 100,
+        "fees": 30,
+        "name": "Apple Inc.",
+        "notes": [
+          {
+            "ts": "2025-12-30T12:00:00.000Z",
+            "text": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+            "backdated": true,
+            "priceAtNote": 273.08
+          }
+        ],
+        "pnlPct": 25.59,
+        "sector": "Technology",
+        "shares": 100,
+        "thesis": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+        "ticker": "AAPL",
+        "weight": 100,
+        "_source": "modal",
+        "addedAt": "2025-12-30T12:00:00.000Z",
+        "avgCost": 273.08,
+        "openDate": "2025-12-30T12:00:00.000Z",
+        "position": "Long",
+        "costBasis": 273.08,
+        "livePrice": 342.96,
+        "open_date": "2025-12-30T12:00:00.000Z",
+        "returnPct": 25.59,
+        "assetClass": "equity",
+        "conviction": 67.8,
+        "marketValue": 34296,
+        "priceSource": "market",
+        "markPriceUsd": 342.959991,
+        "priceCurrency": "USD"
+      }
+    ],
     "watching": [
       {
+        "id": "TSM-legacy-6-2026-06-22",
         "qty": null,
         "fees": 0,
         "name": "Taiwan Semiconductor Manufacturing Company Limited",
         "notes": [],
-        "pnlPct": 0,
+        "pnlPct": -6.95,
         "sector": "Technology",
         "ticker": "TSM",
         "_source": "modal",
         "addedAt": "2026-06-22T12:00:00.000Z",
+        "avgCost": 462.12,
+        "openDate": "2026-06-22T12:00:00.000Z",
         "position": "Watching",
         "costBasis": 462.12,
-        "livePrice": 462.12,
-        "returnPct": 0,
+        "livePrice": 430,
+        "open_date": "2026-06-22T12:00:00.000Z",
+        "returnPct": -6.95,
         "assetClass": "equity",
-        "conviction": 52,
-        "id": "TSM-legacy-6-2026-06-22"
+        "conviction": 75.3
       }
     ],
     "tracking": [
       {
         "id": "GLD-1781937135894-jo5t4",
-        "addedAt": "2026-06-20T06:32:15.894Z",
-        "ticker": "GLD",
-        "position": "Tracking",
+        "name": "SPDR Gold Shares",
         "notes": [
           {
             "ts": "2026-06-20T06:32:15.893Z",
             "text": "Added to Tracking from Valuation tab @ $387.12",
             "priceAtNote": 387.119995
           }
-        ]
+        ],
+        "sector": "ETF",
+        "thesis": "Added to Tracking from Valuation tab @ $387.12",
+        "ticker": "GLD",
+        "addedAt": "2026-06-20T06:32:15.894Z",
+        "openDate": "2026-06-20T06:32:15.894Z",
+        "position": "Tracking",
+        "livePrice": 375.99,
+        "open_date": "2026-06-20T06:32:15.894Z",
+        "assetClass": "etf",
+        "conviction": 35.3
+      },
+      {
+        "id": "TSM-1781937043950-06834",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "notes": [
+          {
+            "ts": "2026-06-20T06:30:43.949Z",
+            "text": "Added to Tracking from Valuation tab @ $462.12",
+            "priceAtNote": 462.119995
+          }
+        ],
+        "sector": "Technology",
+        "thesis": "Added to Tracking from Valuation tab @ $462.12",
+        "ticker": "TSM",
+        "addedAt": "2026-06-20T06:30:43.950Z",
+        "openDate": "2026-06-20T06:30:43.950Z",
+        "position": "Tracking",
+        "livePrice": 430,
+        "open_date": "2026-06-20T06:30:43.950Z",
+        "assetClass": "equity",
+        "conviction": 75.3
       },
       {
         "id": "NVDA-1781937467206-7lrqh",
-        "addedAt": "2026-06-20T06:37:47.206Z",
-        "ticker": "NVDA",
-        "position": "Tracking",
+        "name": "NVIDIA Corporation",
         "notes": [
           {
             "ts": "2026-06-20T06:37:47.203Z",
             "text": "Added to Tracking from Valuation tab @ $210.69",
             "priceAtNote": 210.690002
           }
-        ]
+        ],
+        "sector": "Technology",
+        "thesis": "Added to Tracking from Valuation tab @ $210.69",
+        "ticker": "NVDA",
+        "addedAt": "2026-06-20T06:37:47.206Z",
+        "openDate": "2026-06-20T06:37:47.206Z",
+        "position": "Tracking",
+        "livePrice": 221.3,
+        "open_date": "2026-06-20T06:37:47.206Z",
+        "assetClass": "equity",
+        "conviction": 75.1
       }
     ],
     "avoid": [],
-    "other": [
-      {
-        "id": "AAPL-1782101366221-bvz3g",
-        "addedAt": "2025-12-30T12:00:00.000Z",
-        "ticker": "AAPL",
-        "position": "Long",
-        "qty": 100,
-        "costBasis": 273.08,
-        "fees": 30,
-        "notes": [
-          {
-            "ts": "2025-12-30T12:00:00.000Z",
-            "text": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
-            "priceAtNote": 273.08,
-            "backdated": true
-          }
-        ],
-        "_source": "modal"
-      }
-    ]
+    "other": []
   },
   "transactions": [
     {
       "id": "tx-1782099038659-c4plw",
       "ts": "2026-06-22T03:30:38.659Z",
-      "type": "buy",
-      "ticker": "SNK",
-      "qty": 2000,
-      "price": 15.97,
       "fee": 30,
+      "qty": 2000,
       "cost": 31970,
-      "proceeds": 0,
-      "realizedPL": 0,
+      "date": "2026-06-22T03:30:38.659Z",
+      "type": "buy",
+      "notes": "Good entry",
+      "price": 15.97,
+      "action": "buy",
+      "shares": 2000.0,
+      "ticker": "SNK",
       "entryId": "SNK-1782099038647-jzvn1",
+      "proceeds": 0,
       "entryDate": "2026-06-22T12:00:00.000Z",
       "entryPrice": 15.97,
-      "notes": "Good entry"
+      "realizedPL": 0
     },
     {
       "id": "tx-1782101366224-i4hsh",
       "ts": "2026-06-22T04:09:26.224Z",
-      "type": "buy",
-      "ticker": "AAPL",
-      "qty": 100,
-      "price": 273.08,
       "fee": 30,
+      "qty": 100,
       "cost": 27338,
-      "proceeds": 0,
-      "realizedPL": 0,
+      "date": "2026-06-22T04:09:26.224Z",
+      "type": "buy",
+      "notes": "Good entry",
+      "price": 273.08,
+      "action": "buy",
+      "shares": 100.0,
+      "ticker": "AAPL",
       "entryId": "AAPL-1782101366221-bvz3g",
+      "proceeds": 0,
       "entryDate": "2025-12-30T12:00:00.000Z",
       "entryPrice": 273.08,
-      "notes": "Good entry"
+      "realizedPL": 0
     },
     {
       "id": "tx-1782171181417-akuyl",
       "ts": "2026-06-22T23:33:01.417Z",
-      "type": "sell",
-      "ticker": "SNK",
-      "qty": 2000,
-      "price": 21.16,
       "fee": 0,
-      "proceeds": 42320,
-      "realizedPL": 10379.999999999998,
-      "realizedPLPct": 32.49843456480902,
+      "qty": 2000,
+      "date": "2026-06-22T23:33:01.417Z",
+      "type": "sell",
+      "notes": null,
+      "price": 21.16,
+      "action": "sell",
+      "shares": 2000.0,
+      "ticker": "SNK",
       "entryId": "SNK-1781937967070-uogkm",
+      "proceeds": 42320,
+      "soldDate": "2026-06-22T23:33:01.411Z",
       "entryDate": "2026-06-20T12:00:00.000Z",
       "entryPrice": 15.97,
-      "soldDate": "2026-06-22T23:33:01.411Z",
-      "notes": null,
+      "realizedPL": 10379.999999999998,
       "positionNotes": [
         {
           "ts": "2026-06-20T12:00:00.000Z",
           "text": "Bought 2000 @ $15.97 on 2026-06-20 · Short",
-          "priceAtNote": 15.97,
-          "backdated": false
+          "backdated": false,
+          "priceAtNote": 15.97
         }
-      ]
+      ],
+      "realizedPLPct": 32.49843456480902
     },
     {
       "id": "tx-1782171181419-e8595",
       "ts": "2026-06-22T23:33:01.419Z",
-      "type": "sell",
-      "ticker": "SNK",
-      "qty": 2000,
-      "price": 21.16,
       "fee": 0,
-      "proceeds": 42320,
+      "qty": 2000,
+      "date": "2026-06-22T23:33:01.419Z",
+      "type": "sell",
+      "price": 21.16,
+      "action": "sell",
+      "reason": "position-removed",
+      "shares": 2000.0,
+      "ticker": "SNK",
       "entryId": "SNK-1781937967070-uogkm",
-      "reason": "position-removed"
+      "proceeds": 42320
+    },
+    {
+      "id": "tx-1791575323589-7xhrj",
+      "ts": "2026-10-09T19:48:43.589Z",
+      "fee": 0,
+      "qty": 2000,
+      "date": "2026-10-09T19:48:43.589Z",
+      "type": "sell",
+      "notes": null,
+      "price": 12.245,
+      "action": "sell",
+      "shares": 2000,
+      "ticker": "SNK",
+      "entryId": "SNK-1781937967070-uogkm",
+      "proceeds": 24490,
+      "soldDate": "2026-10-09T19:48:43.589Z",
+      "entryDate": "2026-06-20T12:00:00.000Z",
+      "entryPrice": 15.97,
+      "realizedPL": -7450.000000000003,
+      "positionNotes": [
+        {
+          "ts": "2026-06-20T12:00:00.000Z",
+          "text": "Bought 2000 @ $15.97 on 2026-06-20 · Short",
+          "backdated": false,
+          "priceAtNote": 15.97
+        }
+      ],
+      "realizedPLPct": -23.324984345648097
     }
   ],
   "goodGlobeIndex": {
+    "GLD": {
+      "flags": [
+        "Tracking"
+      ],
+      "notes": "Added to Tracking from Valuation tab @ $387.12",
+      "source": "portfolio",
+      "ticker": "GLD",
+      "assetType": "etf",
+      "entryDate": "2026-06-20T06:32:15.894Z",
+      "entryPrice": 384.589996,
+      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "firstFlaggedAt": "2026-06-20T06:32:15.894Z"
+    },
     "TSM": {
       "flags": [
-        "Watching"
+        "Watching",
+        "Tracking"
       ],
-      "notes": null,
+      "notes": "Added to Tracking from Valuation tab @ $462.12",
       "source": "modal",
       "ticker": "TSM",
       "assetType": "equity",
-      "entryDate": "2026-06-22T03:26:19.570Z",
+      "entryDate": "2026-06-20T06:30:43.950Z",
       "entryPrice": 462.119995,
-      "lastFlaggedAt": "2026-06-22T23:33:12.203Z",
-      "firstFlaggedAt": "2026-06-22T03:26:19.570Z"
-    },
-    "GLD": {
-      "ticker": "GLD",
-      "assetType": "etf",
-      "firstFlaggedAt": "2026-06-22T23:33:12.201Z",
-      "lastFlaggedAt": "2026-06-22T23:33:12.201Z",
-      "flags": [
-        "Tracking"
-      ],
-      "source": "portfolio",
-      "notes": "Added to Tracking from Valuation tab @ $387.12",
-      "entryPrice": 384.589996,
-      "entryDate": "2026-06-22T23:33:12.201Z"
-    },
-    "NVDA": {
-      "ticker": "NVDA",
-      "assetType": "equity",
-      "firstFlaggedAt": "2026-06-22T23:33:12.202Z",
-      "lastFlaggedAt": "2026-06-22T23:33:12.202Z",
-      "flags": [
-        "Tracking"
-      ],
-      "source": "portfolio",
-      "notes": "Added to Tracking from Valuation tab @ $210.69",
-      "entryPrice": 208.649994,
-      "entryDate": "2026-06-22T23:33:12.202Z"
+      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "firstFlaggedAt": "2026-06-20T06:30:43.950Z"
     },
     "AAPL": {
-      "ticker": "AAPL",
-      "assetType": "equity",
-      "firstFlaggedAt": "2026-06-22T23:33:12.203Z",
-      "lastFlaggedAt": "2026-06-22T23:33:12.203Z",
       "flags": [
         "Long"
       ],
-      "source": "portfolio",
       "notes": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+      "source": "portfolio",
+      "ticker": "AAPL",
+      "assetType": "equity",
+      "entryDate": "2025-12-30T12:00:00.000Z",
       "entryPrice": 273.08,
-      "entryDate": "2026-06-22T23:33:12.203Z"
+      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "firstFlaggedAt": "2025-12-30T12:00:00.000Z"
+    },
+    "NVDA": {
+      "flags": [
+        "Tracking"
+      ],
+      "notes": "Added to Tracking from Valuation tab @ $210.69",
+      "source": "portfolio",
+      "ticker": "NVDA",
+      "assetType": "equity",
+      "entryDate": "2026-06-20T06:37:47.206Z",
+      "entryPrice": 208.649994,
+      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "firstFlaggedAt": "2026-06-20T06:37:47.206Z"
     }
   },
   "goodGlobeCurve": {
@@ -277,16 +436,21 @@
         "date": "2026-06-22",
         "level": 100,
         "members": 4
+      },
+      {
+        "date": "2026-10-15",
+        "level": 100,
+        "members": 4
       }
     ],
     "priceSnaps": {
       "_last": {
-        "date": "2026-06-22",
+        "date": "2026-10-15",
         "prices": {
-          "TSM": 467.670013,
-          "AAPL": 297.01001,
-          "NVDA": 208.649994,
-          "GLD": 384.589996
+          "GLD": 381.670013,
+          "TSM": 445.119995,
+          "AAPL": 341.269989,
+          "NVDA": 228.520004
         }
       }
     }
