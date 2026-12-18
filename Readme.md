@@ -6,17 +6,14 @@ Durable, cross-device store for the **Valuatio portfolio**: holdings, watchlists
 
 Valuatio stores your portfolio in the browser's `localStorage`. That's fast, but it's per-device and can be wiped by clearing site data. This repo is the **source of truth**: you export a single JSON snapshot from the app, commit it here, and import it on any device to restore everything.
 
-## How data flows
+## How data flows (since z226, 2026-12-18)
 
-The app runs entirely in the browser and has **no GitHub write token**, so it can't push here directly (same as TRAPP2-BOT and XTRAPP). The flow:
-
-1. In the app: **Home (⌂ top-left) → Portfolio Backend · TRAPP2-PORT → ⤓ Export Portfolio JSON**. This downloads `portfolio_data.json`.
-2. Commit that file to this repo at **`data/portfolio_data.json`** (the **Open Repo to Commit ↗** button jumps straight to the file editor on GitHub).
-3. On any device: **⤒ Import from Repo** pulls it back and restores holdings, watchlists, transactions, cash, and the GoodGlobe Index.
-
-The app reads it from:
+1. **The app writes Supabase.** Signed in under Data Sources → Portfolio sign-in, the app upserts every change to `portfolio_positions` (PORT + ANALYTICS project). That table is owner-only: anon and other accounts can't read or change it.
+2. **Supabase → this repo, hourly.** `Export Supabase → portfolio_data.json` (`pipeline/export_port_from_supabase.py`, :50 every hour) rebuilds `data/portfolio_data.json` from the table in the app's own snapshot shape and commits it when something changed (`[skip ci]`). The file is stamped `"source": "supabase-export"`.
+3. **This repo → Supabase, only on purpose.** `Push PORT → Supabase` pushes the file when the app's **Save to Repo** (or a hand edit) commits it. Scheduled runs skip a file older than 36 h, and never push back a `supabase-export` copy (its reconcile step could delete rows the app added since). `PORT_SYNC_FORCE=1` overrides.
+4. **Restore:** ⤒ **Import from Repo** in the app reads:
 ```
-https://raw.githubusercontent.com/GoodGlobeLLC/TRAPP2-PORT/main/data/portfolio_data.json
+https://raw.githubusercontent.com/TheMostLocal/TRAPP2-PORT/main/data/portfolio_data.json
 ```
 
 ## What's in `data/portfolio_data.json`

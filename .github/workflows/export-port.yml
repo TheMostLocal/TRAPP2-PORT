@@ -1,0 +1,43 @@
+name: Export Supabase → portfolio_data.json
+
+# z226: keeps data/portfolio_data.json current. The app writes portfolio_positions
+# (Supabase) as the signed-in owner on every change; this job copies it back into
+# the repo file each hour so the repo backup and "Import from Repo" stay current.
+# The commit says [skip ci], and the file is stamped source=supabase-export, so
+# "Push PORT → Supabase" never pushes the copy back.
+
+on:
+  schedule:
+    - cron: '50 * * * *'        # hourly at :50
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: port-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Export portfolio_positions → data/portfolio_data.json
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+        run: python3 pipeline/export_port_from_supabase.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/portfolio_data.json; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/portfolio_data.json
+          git commit -m "portfolio: export from Supabase $(TZ=America/New_York date '+%Y-%m-%d %H%M') ET [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

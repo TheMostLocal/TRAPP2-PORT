@@ -436,6 +436,13 @@ def main():
         return 0
     if _stale_for_schedule(d, "portfolio"):
         return 0
+    # z226: a file written by export_port_from_supabase.py is a COPY of Supabase.
+    # Pushing it back could only undo newer app edits (reconcile deletes rows the
+    # app added after the export), so it is never synced unless forced.
+    if d.get("source") == "supabase-export" and (os.environ.get("PORT_SYNC_FORCE") or "").strip() != "1":
+        print("::notice::portfolio: this file is an export FROM Supabase - not pushed back "
+              "(set PORT_SYNC_FORCE=1 to force).")
+        return 0
 
     records = build_records(d)
     price_map = _load_price_map()
