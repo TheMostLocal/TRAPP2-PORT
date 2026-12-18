@@ -1,8 +1,8 @@
 {
   "schema": "valuatio-portfolio/v1",
-  "generatedAt": "2026-12-18T20:53:56.966865Z",
+  "generatedAt": "2026-12-18T21:00:56.787081Z",
   "source": "supabase-export",
-  "lastChangeInSupabase": "2026-10-15T16:10:38.297+00:00",
+  "lastChangeInSupabase": "2026-12-18T20:58:06.206+00:00",
   "counts": {
     "portfolio": 5,
     "holdings": 1,
@@ -13,6 +13,63 @@
   },
   "cashPosition": 94640,
   "portfolio": [
+    {
+      "id": "AAPL-1782101366221-bvz3g",
+      "pnl": 6408,
+      "qty": 100,
+      "fees": 30,
+      "name": "Apple Inc.",
+      "notes": [
+        {
+          "ts": "2025-12-30T12:00:00.000Z",
+          "text": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+          "backdated": true,
+          "priceAtNote": 273.08
+        }
+      ],
+      "pnlPct": 23.58,
+      "sector": "Technology",
+      "shares": 100,
+      "thesis": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
+      "ticker": "AAPL",
+      "weight": 100,
+      "_source": "modal",
+      "addedAt": "2025-12-30T12:00:00.000Z",
+      "avgCost": 273.08,
+      "openDate": "2025-12-30T12:00:00.000Z",
+      "position": "Long",
+      "costBasis": 273.08,
+      "livePrice": 337.46,
+      "open_date": "2025-12-30T12:00:00.000Z",
+      "returnPct": 23.58,
+      "assetClass": "equity",
+      "conviction": 67.4,
+      "marketValue": 33746,
+      "priceSource": "market",
+      "markPriceUsd": 337.46,
+      "priceCurrency": "USD"
+    },
+    {
+      "id": "TSM-legacy-6-2026-06-22",
+      "qty": null,
+      "fees": 0,
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "notes": [],
+      "pnlPct": -23.02,
+      "sector": "Technology",
+      "ticker": "TSM",
+      "_source": "modal",
+      "addedAt": "2026-06-22T12:00:00.000Z",
+      "avgCost": 462.12,
+      "openDate": "2026-06-22T12:00:00.000Z",
+      "position": "Watching",
+      "costBasis": 462.12,
+      "livePrice": 355.72,
+      "open_date": "2026-06-22T12:00:00.000Z",
+      "returnPct": -23.02,
+      "assetClass": "equity",
+      "conviction": 81.9
+    },
     {
       "id": "GLD-1781937135894-jo5t4",
       "name": "SPDR Gold Shares",
@@ -29,31 +86,10 @@
       "addedAt": "2026-06-20T06:32:15.894Z",
       "openDate": "2026-06-20T06:32:15.894Z",
       "position": "Tracking",
-      "livePrice": 375.99,
+      "livePrice": 334.62,
       "open_date": "2026-06-20T06:32:15.894Z",
       "assetClass": "etf",
-      "conviction": 35.3
-    },
-    {
-      "id": "TSM-1781937043950-06834",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "notes": [
-        {
-          "ts": "2026-06-20T06:30:43.949Z",
-          "text": "Added to Tracking from Valuation tab @ $462.12",
-          "priceAtNote": 462.119995
-        }
-      ],
-      "sector": "Technology",
-      "thesis": "Added to Tracking from Valuation tab @ $462.12",
-      "ticker": "TSM",
-      "addedAt": "2026-06-20T06:30:43.950Z",
-      "openDate": "2026-06-20T06:30:43.950Z",
-      "position": "Tracking",
-      "livePrice": 430,
-      "open_date": "2026-06-20T06:30:43.950Z",
-      "assetClass": "equity",
-      "conviction": 75.3
+      "conviction": 66.4
     },
     {
       "id": "NVDA-1781937467206-7lrqh",
@@ -71,74 +107,38 @@
       "addedAt": "2026-06-20T06:37:47.206Z",
       "openDate": "2026-06-20T06:37:47.206Z",
       "position": "Tracking",
-      "livePrice": 221.3,
+      "livePrice": 139.86,
       "open_date": "2026-06-20T06:37:47.206Z",
       "assetClass": "equity",
-      "conviction": 75.1
+      "conviction": 84.2
     },
     {
-      "id": "AAPL-1782101366221-bvz3g",
-      "pnl": 6958,
-      "qty": 100,
-      "fees": 30,
-      "name": "Apple Inc.",
+      "id": "TSM-1781937043950-06834",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "notes": [
         {
-          "ts": "2025-12-30T12:00:00.000Z",
-          "text": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
-          "backdated": true,
-          "priceAtNote": 273.08
+          "ts": "2026-06-20T06:30:43.949Z",
+          "text": "Added to Tracking from Valuation tab @ $462.12",
+          "priceAtNote": 462.119995
         }
       ],
-      "pnlPct": 25.59,
       "sector": "Technology",
-      "shares": 100,
-      "thesis": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
-      "ticker": "AAPL",
-      "weight": 100,
-      "_source": "modal",
-      "addedAt": "2025-12-30T12:00:00.000Z",
-      "avgCost": 273.08,
-      "openDate": "2025-12-30T12:00:00.000Z",
-      "position": "Long",
-      "costBasis": 273.08,
-      "livePrice": 342.96,
-      "open_date": "2025-12-30T12:00:00.000Z",
-      "returnPct": 25.59,
-      "assetClass": "equity",
-      "conviction": 67.8,
-      "marketValue": 34296,
-      "priceSource": "market",
-      "markPriceUsd": 342.959991,
-      "priceCurrency": "USD"
-    },
-    {
-      "id": "TSM-legacy-6-2026-06-22",
-      "qty": null,
-      "fees": 0,
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "notes": [],
-      "pnlPct": -6.95,
-      "sector": "Technology",
+      "thesis": "Added to Tracking from Valuation tab @ $462.12",
       "ticker": "TSM",
-      "_source": "modal",
-      "addedAt": "2026-06-22T12:00:00.000Z",
-      "avgCost": 462.12,
-      "openDate": "2026-06-22T12:00:00.000Z",
-      "position": "Watching",
-      "costBasis": 462.12,
-      "livePrice": 430,
-      "open_date": "2026-06-22T12:00:00.000Z",
-      "returnPct": -6.95,
+      "addedAt": "2026-06-20T06:30:43.950Z",
+      "openDate": "2026-06-20T06:30:43.950Z",
+      "position": "Tracking",
+      "livePrice": 355.72,
+      "open_date": "2026-06-20T06:30:43.950Z",
       "assetClass": "equity",
-      "conviction": 75.3
+      "conviction": 81.9
     }
   ],
   "byRole": {
     "holdings": [
       {
         "id": "AAPL-1782101366221-bvz3g",
-        "pnl": 6958,
+        "pnl": 6408,
         "qty": 100,
         "fees": 30,
         "name": "Apple Inc.",
@@ -150,7 +150,7 @@
             "priceAtNote": 273.08
           }
         ],
-        "pnlPct": 25.59,
+        "pnlPct": 23.58,
         "sector": "Technology",
         "shares": 100,
         "thesis": "Bought 100 @ $273.08 on 2025-12-30 · Good entry",
@@ -162,14 +162,14 @@
         "openDate": "2025-12-30T12:00:00.000Z",
         "position": "Long",
         "costBasis": 273.08,
-        "livePrice": 342.96,
+        "livePrice": 337.46,
         "open_date": "2025-12-30T12:00:00.000Z",
-        "returnPct": 25.59,
+        "returnPct": 23.58,
         "assetClass": "equity",
-        "conviction": 67.8,
-        "marketValue": 34296,
+        "conviction": 67.4,
+        "marketValue": 33746,
         "priceSource": "market",
-        "markPriceUsd": 342.959991,
+        "markPriceUsd": 337.46,
         "priceCurrency": "USD"
       }
     ],
@@ -180,7 +180,7 @@
         "fees": 0,
         "name": "Taiwan Semiconductor Manufacturing Company Limited",
         "notes": [],
-        "pnlPct": -6.95,
+        "pnlPct": -23.02,
         "sector": "Technology",
         "ticker": "TSM",
         "_source": "modal",
@@ -189,11 +189,11 @@
         "openDate": "2026-06-22T12:00:00.000Z",
         "position": "Watching",
         "costBasis": 462.12,
-        "livePrice": 430,
+        "livePrice": 355.72,
         "open_date": "2026-06-22T12:00:00.000Z",
-        "returnPct": -6.95,
+        "returnPct": -23.02,
         "assetClass": "equity",
-        "conviction": 75.3
+        "conviction": 81.9
       }
     ],
     "tracking": [
@@ -213,31 +213,10 @@
         "addedAt": "2026-06-20T06:32:15.894Z",
         "openDate": "2026-06-20T06:32:15.894Z",
         "position": "Tracking",
-        "livePrice": 375.99,
+        "livePrice": 334.62,
         "open_date": "2026-06-20T06:32:15.894Z",
         "assetClass": "etf",
-        "conviction": 35.3
-      },
-      {
-        "id": "TSM-1781937043950-06834",
-        "name": "Taiwan Semiconductor Manufacturing Company Limited",
-        "notes": [
-          {
-            "ts": "2026-06-20T06:30:43.949Z",
-            "text": "Added to Tracking from Valuation tab @ $462.12",
-            "priceAtNote": 462.119995
-          }
-        ],
-        "sector": "Technology",
-        "thesis": "Added to Tracking from Valuation tab @ $462.12",
-        "ticker": "TSM",
-        "addedAt": "2026-06-20T06:30:43.950Z",
-        "openDate": "2026-06-20T06:30:43.950Z",
-        "position": "Tracking",
-        "livePrice": 430,
-        "open_date": "2026-06-20T06:30:43.950Z",
-        "assetClass": "equity",
-        "conviction": 75.3
+        "conviction": 66.4
       },
       {
         "id": "NVDA-1781937467206-7lrqh",
@@ -255,10 +234,31 @@
         "addedAt": "2026-06-20T06:37:47.206Z",
         "openDate": "2026-06-20T06:37:47.206Z",
         "position": "Tracking",
-        "livePrice": 221.3,
+        "livePrice": 139.86,
         "open_date": "2026-06-20T06:37:47.206Z",
         "assetClass": "equity",
-        "conviction": 75.1
+        "conviction": 84.2
+      },
+      {
+        "id": "TSM-1781937043950-06834",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "notes": [
+          {
+            "ts": "2026-06-20T06:30:43.949Z",
+            "text": "Added to Tracking from Valuation tab @ $462.12",
+            "priceAtNote": 462.119995
+          }
+        ],
+        "sector": "Technology",
+        "thesis": "Added to Tracking from Valuation tab @ $462.12",
+        "ticker": "TSM",
+        "addedAt": "2026-06-20T06:30:43.950Z",
+        "openDate": "2026-06-20T06:30:43.950Z",
+        "position": "Tracking",
+        "livePrice": 355.72,
+        "open_date": "2026-06-20T06:30:43.950Z",
+        "assetClass": "equity",
+        "conviction": 81.9
       }
     ],
     "avoid": [],
@@ -386,7 +386,7 @@
       "assetType": "etf",
       "entryDate": "2026-06-20T06:32:15.894Z",
       "entryPrice": 384.589996,
-      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "lastFlaggedAt": "2026-12-18T20:58:05.962Z",
       "firstFlaggedAt": "2026-06-20T06:32:15.894Z"
     },
     "TSM": {
@@ -400,7 +400,7 @@
       "assetType": "equity",
       "entryDate": "2026-06-20T06:30:43.950Z",
       "entryPrice": 462.119995,
-      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "lastFlaggedAt": "2026-12-18T20:58:05.962Z",
       "firstFlaggedAt": "2026-06-20T06:30:43.950Z"
     },
     "AAPL": {
@@ -413,7 +413,7 @@
       "assetType": "equity",
       "entryDate": "2025-12-30T12:00:00.000Z",
       "entryPrice": 273.08,
-      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "lastFlaggedAt": "2026-12-18T20:58:05.962Z",
       "firstFlaggedAt": "2025-12-30T12:00:00.000Z"
     },
     "NVDA": {
@@ -426,7 +426,7 @@
       "assetType": "equity",
       "entryDate": "2026-06-20T06:37:47.206Z",
       "entryPrice": 208.649994,
-      "lastFlaggedAt": "2026-10-15T16:10:38.087Z",
+      "lastFlaggedAt": "2026-12-18T20:58:05.962Z",
       "firstFlaggedAt": "2026-06-20T06:37:47.206Z"
     }
   },
@@ -438,19 +438,19 @@
         "members": 4
       },
       {
-        "date": "2026-10-15",
+        "date": "2026-10-16",
         "level": 100,
         "members": 4
       }
     ],
     "priceSnaps": {
       "_last": {
-        "date": "2026-10-15",
+        "date": "2026-10-16",
         "prices": {
-          "GLD": 381.670013,
-          "TSM": 445.119995,
-          "AAPL": 341.269989,
-          "NVDA": 228.520004
+          "GLD": 382.709991,
+          "TSM": 422.25,
+          "AAPL": 342,
+          "NVDA": 217.229996
         }
       }
     }
